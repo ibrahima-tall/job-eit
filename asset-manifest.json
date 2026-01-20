@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/job-eit/static/css/main.f855e6bc.css",
+    "main.js": "/job-eit/static/js/main.4714d758.js",
+    "static/js/453.90f9a9d6.chunk.js": "/job-eit/static/js/453.90f9a9d6.chunk.js",
+    "index.html": "/job-eit/index.html",
+    "main.f855e6bc.css.map": "/job-eit/static/css/main.f855e6bc.css.map",
+    "main.4714d758.js.map": "/job-eit/static/js/main.4714d758.js.map",
+    "453.90f9a9d6.chunk.js.map": "/job-eit/static/js/453.90f9a9d6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.4714d758.js"
+  ]
+}
